@@ -1,4 +1,4 @@
-# Suporte Técnico — Coletor de Informações (`Suporte-v2.vbs`)
+# Suporte Técnico — Coletor de Informações (`Suporte-v3.vbs`)
 
 Script em **VBScript (WSH/WMI)** desenvolvido para agilizar atendimentos de suporte técnico e *help desk* no Windows. Com apenas um duplo clique, ele coleta dados essenciais do computador, usuário, rede (identificando se o IP é **Fixo** ou **Dinâmico/DHCP**), hardware e sistema, exibindo tudo em uma janela visual limpa com o **IP principal destacado em fonte grande** e botões de cópia rápida.
 
